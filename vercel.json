@@ -1,0 +1,5 @@
+{
+  "buildCommand": "cd costa-brava && npm install && npm run build",
+  "outputDirectory": "costa-brava/dist",
+  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+}
